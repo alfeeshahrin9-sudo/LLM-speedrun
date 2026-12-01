@@ -1,0 +1,27 @@
+# Normalize line endings across platforms
+* text=auto eol=lf
+
+# Explicitly mark scripts and config files as text with LF
+*.py text eol=lf
+*.md text eol=lf
+*.yml text eol=lf
+*.yaml text eol=lf
+*.toml text eol=lf
+*.json text eol=lf
+*.sh text eol=lf
+*.bat text eol=crlf
+*.ps1 text eol=crlf
+
+# Binary files
+*.pt binary
+*.pth binary
+*.bin binary
+*.ckpt binary
+*.safetensors binary
+*.gguf binary
+*.onnx binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.pdf binary

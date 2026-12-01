@@ -1,0 +1,93 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+.conda/
+
+# Testing, linting & type checking
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+.mypy_cache/
+.ruff_cache/
+.hypothesis/
+
+# Jupyter & notebooks
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# ML / LLM artifacts, weights, datasets & experiment logs
+*.pt
+*.pth
+*.bin
+*.ckpt
+*.safetensors
+*.gguf
+*.onnx
+*.h5
+*.hdf5
+*.npy
+*.npz
+*.parquet
+*.arrow
+*.jsonl
+*.tsv
+checkpoints/
+weights/
+models/
+data/
+datasets/
+runs/
+logs/
+wandb/
+mlruns/
+tensorboard/
+outputs/
+artifacts/
+
+# Secrets & environment config
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# IDEs & editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Operating systems
+.DS_Store
+Thumbs.db
+desktop.ini
